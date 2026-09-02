@@ -1,7 +1,7 @@
 {
   "name": "bookstack-ai-connect",
-  "version": "1.0.0",
-  "description": "BookStack AI Connect — sidecar exposing BookStack REST as Servio tools (books, chapters, pages, shelves, attachments, search)",
+  "version": "1.1.0",
+  "description": "BookStack AI Connect — 31 read tools: shelves (3), books (5), chapters (3), pages (5), users (4), roles (3), attachments (2), images (2), search/audit/recycle (3), plus getMe. Combined with Pro (25) = 56 tools per Plugin Tool Coverage Standard v1.",
   "main": "src/index.js",
   "scripts": { "start": "node src/index.js" },
   "keywords": ["bookstack", "wiki", "knowledge", "ai", "mcp", "servio"],

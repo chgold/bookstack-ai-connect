@@ -14,7 +14,7 @@ page revisions and diffs, attachments (small files inline), comments, gallery im
   No URL from an agent is ever fetched; a link attachment's address is returned as data and never opened (no SSRF surface).
 - Restricted content: BookStack enforces entity permissions for the API token's user — restricted shelves / books / chapters / pages answer 404 and are
   missing from lists, search, exports, comments, attachments, images, revisions and counts (proven by the live QA plan).
-- 1.x exposed 13 tools that need admin rights (users, roles, audit log, recycle bin); they answer 403 for a normal service account and are deprecated in the core.
+- 1.x exposed 9 tools that need admin rights (users, roles, audit log, recycle bin); they answer 403 for a normal service account and are deprecated in the core.
 
 ## Service account (least privilege)
 Create a dedicated **non-admin** BookStack user with a role that has **"Access system API"**, view permissions for shelves / books / chapters / pages

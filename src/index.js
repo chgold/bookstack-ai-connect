@@ -4,7 +4,7 @@
  *
  * 2.0.0 is a rewrite (Deep Research round 437, 2026-12-23). 1.x had no inbound auth (anyone who reached the port could call tools with the
  * service token), listened on 0.0.0.0, put ids and the export format into the upstream path unchecked, forwarded `filter` objects as given and
- * exposed 13 tools that need admin rights in BookStack. Now:
+ * exposed 9 tools that need admin rights in BookStack. Now:
  *   - inbound: OAuth 2 + PKCE, scope check, per-user rate limit, 127.0.0.1 bind (servio-sidecar-kit, vendored in src/lib);
  *   - upstream: src/services/bookstackApi.js — ids validated + encoded, final URL re-checked, timeouts, size caps, GET only;
  *   - core = 32 READ tools (src/tools.js) that work for a normal (non-admin) service account. Write / admin tools: bookstack-ai-connect-pro.

@@ -1,10 +1,13 @@
 {
   "name": "bookstack-ai-connect",
-  "version": "1.1.0",
-  "description": "BookStack AI Connect — 31 read tools: shelves (3), books (5), chapters (3), pages (5), users (4), roles (3), attachments (2), images (2), search/audit/recycle (3), plus getMe. Combined with Pro (25) = 56 tools per Plugin Tool Coverage Standard v1.",
+  "version": "2.0.0",
+  "description": "BookStack AI Connect — Goldnat Servio sidecar for BookStack: 32 read tools over the REST API — shelves, books, chapters, pages (with text export), search (BookStack syntax), tags, page revisions and diffs, attachments, comments, images, counts and server info. OAuth 2 + PKCE via servio-sidecar-kit; every id validated; restricted content stays hidden.",
   "main": "src/index.js",
-  "scripts": { "start": "node src/index.js" },
-  "keywords": ["bookstack", "wiki", "knowledge", "ai", "mcp", "servio"],
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": ["bookstack", "wiki", "documentation", "knowledge-base", "ai", "mcp", "servio"],
   "author": "Gold Technology",
   "license": "MIT",
   "repository": { "type": "git", "url": "https://github.com/chgold/bookstack-ai-connect.git" },
